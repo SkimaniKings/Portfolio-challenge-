@@ -180,33 +180,41 @@ header {
   box-shadow: 0 10px 20px rgba(0, 255, 204, 0.4);
 }
 
+
+
 /* Animated Text Wrapper */
 .glitch-text {
-  animation: loopSequence 13.7s linear infinite;
+  animation: loopSequence 21s linear infinite;
   opacity: 0;
   pointer-events: none;
 }
 
-/* Loop animation to reset all */
+/* Loop animation */
 @keyframes loopSequence {
-  0% { opacity: 0; }
-  5% { opacity: 1; }
-  85% { opacity: 1; }
+  0%   { opacity: 0; }
+  3%   { opacity: 1; }
+  96%  { opacity: 1; }
   100% { opacity: 0; }
 }
 
 /* Glitch + Typewriter Line Styling */
 .glitch-line {
+  display: block;
   font-family: monospace;
   font-size: 1.5rem;
   white-space: nowrap;
   overflow: hidden;
   border-right: 2px solid #00ffcc;
-  width: 0;
+  width: 100%;
+  box-sizing: border-box;
   opacity: 0;
-  animation: typewriter 2s steps(30) forwards, glitch 0.3s infinite alternate;
-}
+  margin: 0;
+  text-align: left;
 
+  animation:
+    typewriter 2s steps(30, end) forwards,
+    glitch 0.3s infinite alternate;
+}
 /* Staggered reveal delays */
 .line-1 { animation-delay: 0.5s, 0.5s; }
 .line-2 { animation-delay: 2.7s, 2.7s; }
@@ -215,37 +223,42 @@ header {
 .line-5 { animation-delay: 9.3s, 9.3s; }
 .line-6 { animation-delay: 11.5s, 11.5s; }
 .line-7 { animation-delay: 13.7s, 13.7s; }
+.line-8 { animation-delay: 15.9s, 15.9s; }
+
 
 /* Highlighted Name */
 .highlight {
   color: #ff4081;
 }
 
-/* Typewriter effect */
+/* Typewriter Effect */
 @keyframes typewriter {
+  from {
+    width: 0;
+    opacity: 1;
+  }
   to {
     width: 100%;
     opacity: 1;
   }
 }
-
-/* Glitch shadow flicker */
+/* Glitch Shadow Flicker */
 @keyframes glitch {
-  0% { text-shadow: 2px 0 red; }
-  25% { text-shadow: -2px 0 blue; }
-  50% { text-shadow: 2px 2px lime; }
-  75% { text-shadow: -2px -2px magenta; }
+  0%   { text-shadow: 2px 0 red; }
+  25%  { text-shadow: -2px 0 blue; }
+  50%  { text-shadow: 2px 2px lime; }
+  75%  { text-shadow: -2px -2px magenta; }
   100% { text-shadow: 1px -1px cyan; }
 }
 
-/* Fade in image */
+/* Fade In Image */
 @keyframes fadeIn {
   to {
     opacity: 1;
   }
 }
 
-/*Background color pulse animation */
+/* Background Color Pulse Animation */
 @keyframes bgPulse {
   0%   { background-color: #000; }
   25%  { background-color: #111; }
@@ -261,7 +274,8 @@ header {
     text-align: center;
   }
 
-  .hero-left, .hero-right {
+  .hero-left,
+  .hero-right {
     padding: 1rem;
   }
 
@@ -273,6 +287,7 @@ header {
     margin-top: 2rem;
   }
 }
+
 /* About Section */
 .about {
   padding: 5rem 2rem;
