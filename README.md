@@ -16,7 +16,7 @@ Only HTML & CSS — all creativity had to be expressed within those limits.
 
 ## 🧩 Features
 
-- 🧑‍💻 **About Me** – Catchy intro + interactive traits grid  
+- 🧑‍💻 **About Me** – Interactive traits grid  
 - 🎓 **Education** – Timeline-inspired terminal-themed layout with CV download  
 - ⚙️ **Skills** – 8 languages ranked by level with animated hover effects  
 - 🌐 **Projects** – Floating holographic tiles with launch links  
@@ -57,8 +57,7 @@ This theme expresses:
 ## 👤 About Me
 
 **Name:** Simon Kimani  
-**Cohort:** PLP Academy – July Cohort 2025  
-**Role:** Full-stack Developer in Training  
+**Role:** Full-stack Developer 
 **Email:** [Get in Touch](kimanisimon856@gmail.com)  
 **GitHub:** [Profile](https://github.com/SkimaniKings)  
 
